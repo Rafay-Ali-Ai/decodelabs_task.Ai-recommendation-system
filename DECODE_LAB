@@ -1,0 +1,34 @@
+#include <iostream>
+using namespace std;
+
+class Recommendation {
+public:
+    void suggest(int choice) {
+        switch(choice) {
+            case 1:
+                cout << "Recommended: Inception, Interstellar, Avengers";
+                break;
+            case 2:
+                cout << "Recommended: Atomic Habits, Rich Dad Poor Dad";
+                break;
+            case 3:
+                cout << "Recommended: GTA V, Minecraft, Valorant";
+                break;
+            default:
+                cout << "No Recommendation Found";
+        }
+    }
+};
+
+int main() {
+    Recommendation r;
+    int choice;
+
+    cout << "1. Movies\n2. Books\n3. Games\n";
+    cout << "Enter Choice: ";
+    cin >> choice;
+
+    r.suggest(choice);
+
+    return 0;
+}
